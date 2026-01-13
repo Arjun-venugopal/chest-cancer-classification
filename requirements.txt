@@ -2,7 +2,7 @@ tensorflow
 pandas 
 gdown
 dvc
-mlflow==2.19.0
+mlflow==3.5.0
 dagshub
 notebook
 numpy<2
